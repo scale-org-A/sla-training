@@ -65,7 +65,7 @@
     <test-containers.version>1.15.3</test-containers.version>
     <postgresql.version>42.2.20</postgresql.version>
     <wiremock.version>2.28.0</wiremock.version>
-    <httpclient.version>4.5.13</httpclient.version>
+    <httpclient.version>4.5.14</httpclient.version>
     <junit.version>4.13.2</junit.version>
     <tomcat-embed-core.version>9.0.46</tomcat-embed-core.version>
     <findify-s3mock.version>0.2.6</findify-s3mock.version>
